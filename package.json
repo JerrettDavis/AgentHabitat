@@ -13,6 +13,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "playwright": "^1.65.1"
+    "playwright": "^1.65.2"
   }
 }
